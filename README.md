@@ -4,8 +4,6 @@ A simulated network for a fictional regional health-services organisation, built
 
 **Author:** Trishia Maluleka
 
-![Network topology](images/topology.png)
-
 ## The problem
 
 A typical district health network is flat and has a single path to everything. One failed link or device can cut off a whole facility, every user can reach sensitive data, and faults are found slowly and by hand.
